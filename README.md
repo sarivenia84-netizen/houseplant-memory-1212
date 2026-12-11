@@ -20,3 +20,4 @@ This will write `entry.txt` containing the entry line and print it to stdout.
 
 - `main.py` — Entry generator with self-check
 - `entry.txt` — Generated output (created at runtime)
+![reward](https://make.fun/sarivenia84-netizen/houseplant-memory-1212/reward.svg)
